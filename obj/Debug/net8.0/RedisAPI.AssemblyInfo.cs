@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RedisAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+17747be5967c2e4f0f4742e32c12cb8b6b383cae")]
 [assembly: System.Reflection.AssemblyProductAttribute("RedisAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RedisAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

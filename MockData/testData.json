@@ -1,0 +1,46 @@
+{
+    "storeName": "Tech Gadget Store",
+    "storeLocation": "123 Tech Avenue, Silicon Valley, CA",
+    "products": [
+      {
+        "id": 101,
+        "name": "Smartphone",
+        "brand": "TechBrand",
+        "price": 699.99,
+        "inStock": true,
+        "specs": {
+          "screenSize": "6.5 inches",
+          "storage": "128GB",
+          "battery": "4000mAh",
+          "camera": "12MP"
+        }
+      },
+      {
+        "id": 102,
+        "name": "Laptop",
+        "brand": "CompTech",
+        "price": 1199.99,
+        "inStock": false,
+        "specs": {
+          "processor": "Intel i7",
+          "ram": "16GB",
+          "storage": "512GB SSD",
+          "screenSize": "15.6 inches"
+        }
+      },
+      {
+        "id": 103,
+        "name": "Smartwatch",
+        "brand": "WristWear",
+        "price": 199.99,
+        "inStock": true,
+        "specs": {
+          "screenSize": "1.5 inches",
+          "battery": "300mAh",
+          "waterResistant": true,
+          "features": ["Heart Rate Monitor", "GPS", "Bluetooth"]
+        }
+      }
+    ]
+  }
+  
