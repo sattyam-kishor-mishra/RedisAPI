@@ -50,6 +50,14 @@ namespace RedisAPI.Controllers
             return CreatedAtRoute(nameof(GetPlatformById), new {Id = platform.Id}, platform);
         }
 
+        [HttpGet]
+        public ActionResult<Platform> CreatePlatforms([FromQuery] string name)
+        {
+            
+
+            return Ok(new {name});
+        }
+
 
     }
 }
